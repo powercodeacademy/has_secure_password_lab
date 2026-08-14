@@ -1,0 +1,10 @@
+<% if current_user %>
+  <h1>Hi, <%= current_user.name %>.</h1>
+  <%= form_tag ({controller: 'sessions', action: 'destroy', method: 'post'}) do %>
+    <input type="submit" value="Logout">
+  <% end %>
+<% else %>
+  <h1>Welcome!</h1>
+  <%= link_to 'Sign up', '/signup' %> |
+  <%= link_to 'Login', '/login' %>
+<% end %>
