@@ -1,0 +1,7 @@
+<h1>Sign Up</h1>
+<%= form_tag ({controller: 'users', action: 'create', method: 'post'}) do %>
+  <label>Name: <input name="user[name]"></label><br>
+  <label>Password: <input type="password" name="user[password]"></label><br>
+  <label>Confirm Password: <input type="password" name="user[password_confirmation]"></label><br>
+  <input type="submit" value="Sign Up">
+<% end %>
