@@ -1,0 +1,24 @@
+<h1>Sign Up</h1>
+
+<%= form_with model: @user do |f| %>
+  <div>
+    <%= f.label :name, "Username" %>
+    <%= f.text_field :name %>
+  </div>
+
+  <div>
+    <%= f.label :password %>
+    <%= f.password_field :password %>
+  </div>
+
+  <div>
+    <%= f.label :password_confirmation %>
+    <%= f.password_field :password_confirmation %>
+  </div>
+
+  <%= f.submit "Sign Up" %>
+<% end %>
+
+<p>
+  <%= link_to "Log in", login_path %>
+</p>
